@@ -3,7 +3,7 @@ from core.models import Character
 
 
 class ConsoleView:
-    """Заглушка графічного інтерфейсу (GUI) для перевірки роботи бізнес-логіки."""
+    """Заглушка графічного інтерфейсу (GUI) для перевірки роботи бізнес-логіки та кешу."""
 
     @staticmethod
     def show_characters(title: str, characters: List[Character]) -> None:
@@ -12,3 +12,4 @@ class ConsoleView:
             print(f"• {char.short_info} | Регіон: {char.nation}")
             print(f"  Титул: {char.title}")
             print(f"  Навички: {', '.join(char.skills_names)}")
+            print(f"  Локальний портрет: {char.portrait_path or 'Не завантажено'}")

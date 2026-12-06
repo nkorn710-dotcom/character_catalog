@@ -14,6 +14,7 @@ class Character:
     nation: str          # Регіон (Mondstadt, Liyue тощо)
     description: str
     skills_names: List[str]
+    portrait_path: str = ""  # Локальний шлях до закешованого портрета
 
     @property
     def rarity_stars(self) -> str:
